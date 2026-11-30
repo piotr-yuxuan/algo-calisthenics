@@ -14,7 +14,7 @@
   :dependencies [[camel-snake-kebab "0.4.3"]
                  [clj-time "0.15.2"]
                  [instaparse "1.5.0"]
-                 [metosin/malli "0.20.3"]
+                 [metosin/malli "0.20.4"]
                  [org.clojure/data.csv "1.1.1"]
                  [org.clojure/clojure "1.13.0-alpha11"]]
   :profiles {:github {:github/topics ["kata" "playground" "algorithm" "practice" "code"]
