@@ -13,7 +13,7 @@
   :main advent-of-code-2020.main
   :dependencies [[camel-snake-kebab "0.4.3"]
                  [clj-time "0.15.2"]
-                 [instaparse "1.5.0"]
+                 [instaparse "1.5.2"]
                  [metosin/malli "0.20.4"]
                  [org.clojure/data.csv "1.1.1"]
                  [org.clojure/clojure "1.13.0-alpha12"]]
